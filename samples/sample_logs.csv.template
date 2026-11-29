@@ -1,0 +1,8 @@
+# Sample CSV template for Log Grouper input format
+# The tool expects CSV files with these columns:
+
+timestamp,page,error_code,message,source
+2026-11-29T10:15:00,/api/users,ERR500,Connection timeout,server_1
+2026-11-29T10:15:30,/api/orders,ERR404,Resource not found,server_1
+2026-11-29T10:16:00,/api/products,ERR500,Database connection failed,server_2
+2026-11-29T10:16:30,/api/users,ERR404,User not found,server_1
