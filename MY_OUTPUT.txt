@@ -1,0 +1,18 @@
+OUTAGE ERROR SUMMARY REPORT
+============================
+
+The Python script process_outage_logs.py has been created at:
+  scripts/process_outage_logs.py
+
+It processes the CSV file and generates outage_summary.csv with these columns:
+  - outage_id
+  - service
+  - count (number of ERROR/FATAL entries)
+  - first_error_time (timestamp of first occurrence)
+  - message (message from first error entry)
+
+To run the script:
+  python scripts/process_outage_logs.py
+
+The script will output the summary CSV file to:
+  outage_summary.csv
