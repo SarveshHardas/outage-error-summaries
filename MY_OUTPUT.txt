@@ -11,6 +11,8 @@ It processes the CSV file and generates outage_summary.csv with these columns:
   - first_error_time (timestamp of first occurrence)
   - message (message from first error entry)
 
+Rows within each outage are ordered by earliest first_error_time, oldest first.
+
 To run the script:
   python scripts/process_outage_logs.py
 

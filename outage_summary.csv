@@ -1,0 +1,7 @@
+outage_id,service,count,first_error_time,message
+OUT-01,eta-routing,28,2026-08-17T18:02:11,eta-routing local failure: ERR_ROUTE_COMPUTE_FAILED
+OUT-01,dispatch-matching,46,2026-08-17T18:05:31,dispatch-matching call to eta-routing failed: ERR_UPSTREAM_TIMEOUT
+OUT-01,rider-app-gateway,24,2026-08-17T18:05:36,rider-app-gateway call to dispatch-matching failed: ERR_DEPENDENCY_UNAVAILABLE
+OUT-01,maps-geocode,11,2026-08-17T18:05:44,maps-geocode local failure: ERR_GEOCODE_LOOKUP_FAILED
+OUT-01,payment-auth,11,2026-08-17T18:05:51,payment-auth local failure: ERR_RATE_LIMIT_EXCEEDED
+OUT-01,rider-auth-session,11,2026-08-17T18:06:10,rider-auth-session returned 401 to caller (ERR_TOKEN_VALIDATION_FAILED)
